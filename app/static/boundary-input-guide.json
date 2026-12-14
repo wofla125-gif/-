@@ -1,0 +1,10 @@
+{
+  "description": "입력 형식 안내. 아래 example은 합성 시험 자료로 실제 프로젝트 저장에 사용할 수 없습니다. 직접 작성·소유한 실제 원자료는 출처·보관 근거·PNU·좌표계를 확인해 별도로 준비하세요. VWorld 도형을 USER_OWNED로 바꿔 저장하지 마세요.",
+  "example": {
+    "coordinates": {"format": "PROJECTED_GEOMETRY_V1", "crs": "EPSG:5186", "unit": "m", "axis_order": "xy", "origin": [200000, 550000], "rotation_deg": 0},
+    "sources": [{"id": "owned-source", "title": "SYNTHETIC_TEST 형식 예제", "provider": "직접 작성", "reference": "example-local-geometry", "as_of": "2026-10-20", "acquired_on": "2026-10-20", "retention": "USER_OWNED", "rights_basis": "시험 목적으로 직접 작성한 가상 좌표이며 실제 필지가 아님", "data_class": "SYNTHETIC_TEST"}],
+    "parcels": [{"id": "parcel-a", "pnu": "4145010100100010001", "source_id": "owned-source", "geometry": {"type": "Polygon", "coordinates": [[[0,0],[20,0],[20,10],[0,10],[0,0]]]}, "official_area_m2": null, "official_area_reference": null}],
+    "exclusions": [], "roads": [], "surrounding": [],
+    "exclusions_status": "UNKNOWN", "roads_status": "UNKNOWN", "surrounding_status": "UNKNOWN"
+  }
+}

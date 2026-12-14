@@ -1,0 +1,12 @@
+{
+  "name": "site-layout-local",
+  "private": true,
+  "version": "0.1.0",
+  "description": "P01-P10 integrated local site planning workspace",
+  "dependencies": {
+    "leaflet": "1.9.4"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  }
+}

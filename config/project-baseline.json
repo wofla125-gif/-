@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "baseline_id": "B1.15",
+  "development_scope": {
+    "policy_version": "new-construction-1",
+    "business_mode": "GENERAL_NEW_CONSTRUCTION",
+    "decision_id": "CHG-016",
+    "confirmed_on": "2026-10-21",
+    "deferred_business_modes": [
+      "REDEVELOPMENT",
+      "RECONSTRUCTION",
+      "SMALL_SCALE_HOUSING_RENEWAL"
+    ],
+    "special_business_incentives_in_initial_scope": false,
+    "ordinary_applicable_regulations_required": true,
+    "permit_route_status": "determine_from_site_and_proposed_scale"
+  }
+}

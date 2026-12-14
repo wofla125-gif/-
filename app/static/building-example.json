@@ -1,0 +1,1247 @@
+{
+  "template_key": "synthetic_A",
+  "name": "SYNTHETIC_TEST floor ledger",
+  "data_class": "SYNTHETIC_TEST",
+  "unit": "m",
+  "axis_order": "xy",
+  "north_direction": [
+    0,
+    1
+  ],
+  "elevation_datum": "SYNTHETIC_TEST local first-floor zero, not a site elevation",
+  "source": {
+    "id": "owned",
+    "title": "SYNTHETIC_TEST manually specified rectangles",
+    "provider": "직접 작성 합성 시험",
+    "reference": "local-synthetic-test-only",
+    "as_of": "2026-10-21",
+    "acquired_on": "2026-10-21",
+    "retention": "USER_OWNED",
+    "rights_basis": "기능 시험을 위해 직접 작성. 실제 건축 설계·검토 자료가 아님",
+    "data_class": "SYNTHETIC_TEST",
+    "source_accuracy_m": 0,
+    "accuracy_unknown_reason": "직접 정의한 합성 좌표에 한해 정확한 산술값 사용"
+  },
+  "drawing_review": {
+    "status": "OWNER_REVIEWED",
+    "reviewer": "SYNTHETIC_TEST fixture author",
+    "reviewed_on": "2026-10-21",
+    "original_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "note": "합성 산술 시험에만 사용하는 검토 메타데이터. 실제 도면 검토 아님"
+  },
+  "plans": [
+    {
+      "id": "PILOTIS",
+      "name": "SYNTHETIC_TEST PILOTIS",
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.4,
+              0.0
+            ],
+            [
+              29.4,
+              27.0
+            ],
+            [
+              0.0,
+              27.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              29.4,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "units": [],
+      "cores": [
+        {
+          "id": "core",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  3.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  20.0
+                ]
+              ]
+            ]
+          },
+          "stairs": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  1.4,
+                  20.1
+                ],
+                [
+                  1.4,
+                  20.4
+                ],
+                [
+                  0.1,
+                  20.4
+                ],
+                [
+                  0.1,
+                  20.1
+                ],
+                [
+                  1.4,
+                  20.1
+                ]
+              ]
+            ]
+          },
+          "elevators": [
+            {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    1.4,
+                    20.6
+                  ],
+                  [
+                    1.4,
+                    20.9
+                  ],
+                  [
+                    0.1,
+                    20.9
+                  ],
+                  [
+                    0.1,
+                    20.6
+                  ],
+                  [
+                    1.4,
+                    20.6
+                  ]
+                ]
+              ]
+            }
+          ],
+          "entrance": [
+            3,
+            20.5
+          ],
+          "basement_anchor": [
+            2,
+            20.5
+          ],
+          "basement_level_m": null,
+          "unknown_reason": "합성 도형 시험 · 실제 지하 연결 미검토"
+        }
+      ],
+      "parts": [
+        {
+          "id": "common",
+          "kind": "COMMON",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.0,
+                  27.0
+                ],
+                [
+                  29.4,
+                  27.0
+                ],
+                [
+                  29.4,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  27.0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "facades": [
+        {
+          "id": "wall_0_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              29.4,
+              0.0
+            ],
+            [
+              29.4,
+              27.0
+            ]
+          ]
+        },
+        {
+          "id": "wall_0_1",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              29.4,
+              27.0
+            ],
+            [
+              0.0,
+              27.0
+            ]
+          ]
+        },
+        {
+          "id": "wall_0_2",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              27.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "wall_0_3",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              29.4,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "building_entrances": [
+        [
+          29.4,
+          20.5
+        ]
+      ],
+      "area_schedule": {
+        "exclusive_m2": 0,
+        "shared_m2": 793.8,
+        "service_m2": 0,
+        "outline_m2": 793.8,
+        "reference": "SYNTHETIC_TEST independent rectangle areas"
+      }
+    },
+    {
+      "id": "TYPICAL",
+      "name": "SYNTHETIC_TEST TYPICAL",
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.4,
+              0.0
+            ],
+            [
+              29.4,
+              27.0
+            ],
+            [
+              0.0,
+              27.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              29.4,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "units": [
+        {
+          "id": "u84_0",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  4.2,
+                  0.0
+                ],
+                [
+                  4.2,
+                  20.0
+                ],
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  4.2,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 84.0,
+          "core_id": "core",
+          "entrance": [
+            2.1,
+            20
+          ],
+          "access_path": [
+            [
+              2.1,
+              20
+            ],
+            [
+              2.1,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_1",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  8.4,
+                  0.0
+                ],
+                [
+                  8.4,
+                  20.0
+                ],
+                [
+                  4.2,
+                  20.0
+                ],
+                [
+                  4.2,
+                  0.0
+                ],
+                [
+                  8.4,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 84.0,
+          "core_id": "core",
+          "entrance": [
+            6.300000000000001,
+            20
+          ],
+          "access_path": [
+            [
+              6.300000000000001,
+              20
+            ],
+            [
+              6.300000000000001,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_2",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  12.6,
+                  0.0
+                ],
+                [
+                  12.6,
+                  20.0
+                ],
+                [
+                  8.4,
+                  20.0
+                ],
+                [
+                  8.4,
+                  0.0
+                ],
+                [
+                  12.6,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 83.99999999999999,
+          "core_id": "core",
+          "entrance": [
+            10.5,
+            20
+          ],
+          "access_path": [
+            [
+              10.5,
+              20
+            ],
+            [
+              10.5,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_3",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  16.8,
+                  0.0
+                ],
+                [
+                  16.8,
+                  20.0
+                ],
+                [
+                  12.6,
+                  20.0
+                ],
+                [
+                  12.6,
+                  0.0
+                ],
+                [
+                  16.8,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 84.00000000000003,
+          "core_id": "core",
+          "entrance": [
+            14.7,
+            20
+          ],
+          "access_path": [
+            [
+              14.7,
+              20
+            ],
+            [
+              14.7,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_4",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  21.0,
+                  0.0
+                ],
+                [
+                  21.0,
+                  20.0
+                ],
+                [
+                  16.8,
+                  20.0
+                ],
+                [
+                  16.8,
+                  0.0
+                ],
+                [
+                  21.0,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 83.99999999999999,
+          "core_id": "core",
+          "entrance": [
+            18.9,
+            20
+          ],
+          "access_path": [
+            [
+              18.9,
+              20
+            ],
+            [
+              18.9,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_5",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  25.2,
+                  0.0
+                ],
+                [
+                  25.2,
+                  20.0
+                ],
+                [
+                  21.0,
+                  20.0
+                ],
+                [
+                  21.0,
+                  0.0
+                ],
+                [
+                  25.2,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 83.99999999999999,
+          "core_id": "core",
+          "entrance": [
+            23.1,
+            20
+          ],
+          "access_path": [
+            [
+              23.1,
+              20
+            ],
+            [
+              23.1,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u84_6",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  29.4,
+                  0.0
+                ],
+                [
+                  29.4,
+                  20.0
+                ],
+                [
+                  25.2,
+                  20.0
+                ],
+                [
+                  25.2,
+                  0.0
+                ],
+                [
+                  29.4,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 83.99999999999999,
+          "core_id": "core",
+          "entrance": [
+            27.299999999999997,
+            20
+          ],
+          "access_path": [
+            [
+              27.299999999999997,
+              20
+            ],
+            [
+              27.299999999999997,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u59_0",
+          "type_label": "59",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  9.8,
+                  21.0
+                ],
+                [
+                  9.8,
+                  27.0
+                ],
+                [
+                  0.0,
+                  27.0
+                ],
+                [
+                  0.0,
+                  21.0
+                ],
+                [
+                  9.8,
+                  21.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 58.800000000000004,
+          "core_id": "core",
+          "entrance": [
+            4.9,
+            21
+          ],
+          "access_path": [
+            [
+              4.9,
+              21
+            ],
+            [
+              4.9,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u59_1",
+          "type_label": "59",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  19.6,
+                  21.0
+                ],
+                [
+                  19.6,
+                  27.0
+                ],
+                [
+                  9.8,
+                  27.0
+                ],
+                [
+                  9.8,
+                  21.0
+                ],
+                [
+                  19.6,
+                  21.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 58.800000000000004,
+          "core_id": "core",
+          "entrance": [
+            14.700000000000001,
+            21
+          ],
+          "access_path": [
+            [
+              14.700000000000001,
+              21
+            ],
+            [
+              14.700000000000001,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        },
+        {
+          "id": "u59_2",
+          "type_label": "59",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  29.4,
+                  21.0
+                ],
+                [
+                  29.4,
+                  27.0
+                ],
+                [
+                  19.6,
+                  27.0
+                ],
+                [
+                  19.6,
+                  21.0
+                ],
+                [
+                  29.4,
+                  21.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 58.79999999999998,
+          "core_id": "core",
+          "entrance": [
+            24.5,
+            21
+          ],
+          "access_path": [
+            [
+              24.5,
+              21
+            ],
+            [
+              24.5,
+              20.5
+            ],
+            [
+              3,
+              20.5
+            ]
+          ]
+        }
+      ],
+      "cores": [
+        {
+          "id": "core",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  3.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  21.0
+                ],
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  20.0
+                ]
+              ]
+            ]
+          },
+          "stairs": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  1.4,
+                  20.1
+                ],
+                [
+                  1.4,
+                  20.4
+                ],
+                [
+                  0.1,
+                  20.4
+                ],
+                [
+                  0.1,
+                  20.1
+                ],
+                [
+                  1.4,
+                  20.1
+                ]
+              ]
+            ]
+          },
+          "elevators": [
+            {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    1.4,
+                    20.6
+                  ],
+                  [
+                    1.4,
+                    20.9
+                  ],
+                  [
+                    0.1,
+                    20.9
+                  ],
+                  [
+                    0.1,
+                    20.6
+                  ],
+                  [
+                    1.4,
+                    20.6
+                  ]
+                ]
+              ]
+            }
+          ],
+          "entrance": [
+            3,
+            20.5
+          ],
+          "basement_anchor": [
+            2,
+            20.5
+          ],
+          "basement_level_m": null,
+          "unknown_reason": "합성 도형 시험 · 실제 지하 연결 미검토"
+        }
+      ],
+      "parts": [
+        {
+          "id": "common",
+          "kind": "COMMON",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  29.4,
+                  20.0
+                ],
+                [
+                  25.2,
+                  20.0
+                ],
+                [
+                  21.0,
+                  20.0
+                ],
+                [
+                  16.8,
+                  20.0
+                ],
+                [
+                  12.6,
+                  20.0
+                ],
+                [
+                  8.4,
+                  20.0
+                ],
+                [
+                  4.2,
+                  20.0
+                ],
+                [
+                  3.0,
+                  20.0
+                ],
+                [
+                  3.0,
+                  21.0
+                ],
+                [
+                  9.8,
+                  21.0
+                ],
+                [
+                  19.6,
+                  21.0
+                ],
+                [
+                  29.4,
+                  21.0
+                ],
+                [
+                  29.4,
+                  20.0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "facades": [
+        {
+          "id": "win_u84_0",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_0",
+          "points": [
+            [
+              0.0,
+              0
+            ],
+            [
+              4.2,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_1",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_1",
+          "points": [
+            [
+              4.2,
+              0
+            ],
+            [
+              8.4,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_2",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_2",
+          "points": [
+            [
+              8.4,
+              0
+            ],
+            [
+              12.6,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_3",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_3",
+          "points": [
+            [
+              12.6,
+              0
+            ],
+            [
+              16.8,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_4",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_4",
+          "points": [
+            [
+              16.8,
+              0
+            ],
+            [
+              21.0,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_5",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_5",
+          "points": [
+            [
+              21.0,
+              0
+            ],
+            [
+              25.2,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u84_6",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u84_6",
+          "points": [
+            [
+              25.2,
+              0
+            ],
+            [
+              29.4,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "win_u59_0",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u59_0",
+          "points": [
+            [
+              0.0,
+              27
+            ],
+            [
+              9.8,
+              27
+            ]
+          ],
+          "outward_normal": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "win_u59_1",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u59_1",
+          "points": [
+            [
+              9.8,
+              27
+            ],
+            [
+              19.6,
+              27
+            ]
+          ],
+          "outward_normal": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "win_u59_2",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u59_2",
+          "points": [
+            [
+              19.6,
+              27
+            ],
+            [
+              29.4,
+              27
+            ]
+          ],
+          "outward_normal": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wall_0_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              29.4,
+              0.0
+            ],
+            [
+              29.4,
+              27.0
+            ]
+          ]
+        },
+        {
+          "id": "wall_1_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              27.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "building_entrances": [
+        [
+          29.4,
+          20.5
+        ]
+      ],
+      "area_schedule": {
+        "exclusive_m2": 764.4,
+        "shared_m2": 29.4,
+        "service_m2": 0,
+        "outline_m2": 793.8,
+        "reference": "SYNTHETIC_TEST independent rectangle areas"
+      }
+    }
+  ],
+  "floors": [
+    {
+      "floor_no": 1,
+      "kind": "PILOTIS",
+      "plan_id": "PILOTIS",
+      "elevation_m": 0,
+      "height_m": 3
+    },
+    {
+      "floor_no": 2,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 3,
+      "height_m": 3
+    },
+    {
+      "floor_no": 3,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 6,
+      "height_m": 3
+    }
+  ],
+  "change_reason": "SYNTHETIC_TEST independent known areas"
+}

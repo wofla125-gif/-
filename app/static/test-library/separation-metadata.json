@@ -1,0 +1,143 @@
+{
+  "test59_pair": {
+    "normalized_input_sha256": "d4338844d1cfc161ac6472979fdceb60b2fabe1b01da242f377d06b7b102e8d7",
+    "wall_metadata": {
+      "PILOTIS:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_2": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_2": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      }
+    },
+    "data_class": "SYNTHETIC_TEST",
+    "basis": "독자 작성 시험 주동 외벽 분류. 실제 도면의 측벽 인증 아님"
+  },
+  "test84_pair": {
+    "normalized_input_sha256": "69fae9753266f7121379ddb1766aff0e9e6237f7498f8534fea6dcd4592d5351",
+    "wall_metadata": {
+      "PILOTIS:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_2": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_2": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      }
+    },
+    "data_class": "SYNTHETIC_TEST",
+    "basis": "독자 작성 시험 주동 외벽 분류. 실제 도면의 측벽 인증 아님"
+  },
+  "test_mix_top": {
+    "normalized_input_sha256": "8a35d123f9f01c0bad5c989aa6cead5ab9fd9267bbfbf1d06021513bebe76597",
+    "wall_metadata": {
+      "PILOTIS:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_3": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "PILOTIS:opaque0_4": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_3": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TYPICAL:opaque0_4": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TOP:opaque0_0": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TOP:opaque0_1": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TOP:opaque0_3": {
+        "role": "MAIN",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      },
+      "TOP:opaque0_4": {
+        "role": "SIDE",
+        "classification_verified": true,
+        "daylight_window_area_ge_0_5_m2": false
+      }
+    },
+    "data_class": "SYNTHETIC_TEST",
+    "basis": "독자 작성 시험 주동 외벽 분류. 실제 도면의 측벽 인증 아님"
+  }
+}

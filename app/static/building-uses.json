@@ -1,0 +1,130 @@
+{
+  "version": "building-uses-annex1-2025-10-01",
+  "checked_on": "2026-11-03",
+  "annex_amended_on": "2025-10-01",
+  "source": "https://www.law.go.kr/법령/건축법시행령",
+  "source_tool": "korean-law-mcp get_annexes (건축법 시행령, 별표1)",
+  "scope": "별표 1 주용도 구분; 세부 항목·면적·층수 요건과 입지 허용은 별도 검토",
+  "items": [
+    {
+      "number": "1",
+      "name": "단독주택"
+    },
+    {
+      "number": "2",
+      "name": "공동주택"
+    },
+    {
+      "number": "3",
+      "name": "제1종 근린생활시설"
+    },
+    {
+      "number": "4",
+      "name": "제2종 근린생활시설"
+    },
+    {
+      "number": "5",
+      "name": "문화 및 집회시설"
+    },
+    {
+      "number": "6",
+      "name": "종교시설"
+    },
+    {
+      "number": "7",
+      "name": "판매시설"
+    },
+    {
+      "number": "8",
+      "name": "운수시설"
+    },
+    {
+      "number": "9",
+      "name": "의료시설"
+    },
+    {
+      "number": "10",
+      "name": "교육연구시설"
+    },
+    {
+      "number": "11",
+      "name": "노유자시설"
+    },
+    {
+      "number": "12",
+      "name": "수련시설"
+    },
+    {
+      "number": "13",
+      "name": "운동시설"
+    },
+    {
+      "number": "14",
+      "name": "업무시설"
+    },
+    {
+      "number": "15",
+      "name": "숙박시설"
+    },
+    {
+      "number": "16",
+      "name": "위락시설"
+    },
+    {
+      "number": "17",
+      "name": "공장"
+    },
+    {
+      "number": "18",
+      "name": "창고시설"
+    },
+    {
+      "number": "19",
+      "name": "위험물 저장 및 처리 시설"
+    },
+    {
+      "number": "20",
+      "name": "자동차 관련 시설"
+    },
+    {
+      "number": "21",
+      "name": "동물 및 식물 관련 시설"
+    },
+    {
+      "number": "22",
+      "name": "자원순환 관련 시설"
+    },
+    {
+      "number": "23",
+      "name": "교정시설"
+    },
+    {
+      "number": "23의2",
+      "name": "국방ㆍ군사시설"
+    },
+    {
+      "number": "24",
+      "name": "방송통신시설"
+    },
+    {
+      "number": "25",
+      "name": "발전시설"
+    },
+    {
+      "number": "26",
+      "name": "묘지 관련 시설"
+    },
+    {
+      "number": "27",
+      "name": "관광 휴게시설"
+    },
+    {
+      "number": "28",
+      "name": "장례시설"
+    },
+    {
+      "number": "29",
+      "name": "야영장 시설"
+    }
+  ]
+}

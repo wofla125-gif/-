@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>규모검토 · 사업대지 설정</title>
+<link rel="stylesheet" href="/static/plan-view.css"><script src="/static/plan-view.js" defer></script>
+<link rel="stylesheet" href="/static/desktop-accounts.css"><script src="/static/desktop-accounts.js" defer></script>
+<link rel="stylesheet" href="/leaflet/leaflet.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/boundary.css"><link rel="stylesheet" href="/static/regulations.css">
+<script src="/leaflet/leaflet.js" defer></script><script src="/static/app.js" defer></script><script src="/static/boundary.js" defer></script><script src="/static/regulations.js" defer></script><script src="/static/parcel-evidence.js" defer></script><link rel="stylesheet" href="/static/library.css"><script src="/static/library.js" defer></script><link rel="stylesheet" href="/static/evaluation.css"><script src="/static/evaluation.js" defer></script><link rel="stylesheet" href="/static/layout-search.css"><script src="/static/layout-search.js" defer></script><link rel="stylesheet" href="/static/parking.css"><script src="/static/parking.js" defer></script><script src="/static/integration.js" defer></script><script src="/static/exports.js" defer></script><link rel="stylesheet" href="/static/workflow.css"><script src="/static/workflow.js" defer></script><script src="/static/reference-sites.js" defer></script><script src="/static/planning.js" defer></script><link rel="stylesheet" href="/static/site-review.css"><script src="/static/site-review-model.js" defer></script><script src="/static/site-review.js" defer></script><link rel="stylesheet" href="/static/parcel-map.css"><script src="/static/parcel-map.js" defer></script><link rel="stylesheet" href="/static/workspace.css"><script src="/static/real-rules.js" defer></script><link rel="stylesheet" href="/static/source-scenarios.css"><script src="/static/source-scenarios.js" defer></script><script src="/static/legal-resolution.js" defer></script><script src="/site-yield/view.js" defer></script><script src="/static/site-yield.js" defer></script><script src="/static/workspace.js" defer></script><script src="file-entry.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="brand-mark">▤</span><div>규모검토<small>SITE PLANNING WORKSPACE</small></div></div><div class="header-meta"><span class="status-dot"></span>로컬 프로젝트 <span class="pill">P10 통합 기획·출력</span></div></header>
+<nav aria-label="작업 단계"><a href="#site-start"><b><span>01</span> 사업대지</b></a><a href="#legal-panel">02 법규·조건</a><a href="#planning-panel">AI 계획</a><a href="#library-panel">03 주동</a><a href="#evaluation-panel">독립 평가</a><a href="#layout-search-panel">04 배치 탐색</a><a href="#parking-panel">05 지하주차장</a><a href="#integration-panel">06 지상·지하 통합</a><a href="#export-panel">07 통합 출력·재개</a></nav>
+<main>
+<aside class="controls" id="site-start">
+<div class="eyebrow">PROJECT</div><h1>사업대지 설정</h1><p class="intro">주소에서 시작해 사업에 포함할 필지를 선택하세요.</p>
+<label for="projects">저장한 프로젝트</label><select id="projects"><option value="">새 프로젝트</option></select>
+<label for="name">프로젝트 이름</label><input id="name" maxlength="120" value="새 대지 규모검토">
+<div class="section-line"></div><div class="eyebrow">FIND YOUR SITE</div>
+<label for="legal-use">건축물 용도</label><select id="legal-use" aria-describedby="building-use-help"><option value="">공동주택 (기본값)</option><option value="단독주택">1. 단독주택</option><option value="공동주택">2. 공동주택</option><option value="제1종 근린생활시설">3. 제1종 근린생활시설</option><option value="제2종 근린생활시설">4. 제2종 근린생활시설</option><option value="문화 및 집회시설">5. 문화 및 집회시설</option><option value="종교시설">6. 종교시설</option><option value="판매시설">7. 판매시설</option><option value="운수시설">8. 운수시설</option><option value="의료시설">9. 의료시설</option><option value="교육연구시설">10. 교육연구시설</option><option value="노유자시설">11. 노유자시설</option><option value="수련시설">12. 수련시설</option><option value="운동시설">13. 운동시설</option><option value="업무시설">14. 업무시설</option><option value="숙박시설">15. 숙박시설</option><option value="위락시설">16. 위락시설</option><option value="공장">17. 공장</option><option value="창고시설">18. 창고시설</option><option value="위험물 저장 및 처리 시설">19. 위험물 저장 및 처리 시설</option><option value="자동차 관련 시설">20. 자동차 관련 시설</option><option value="동물 및 식물 관련 시설">21. 동물 및 식물 관련 시설</option><option value="자원순환 관련 시설">22. 자원순환 관련 시설</option><option value="교정시설">23. 교정시설</option><option value="국방ㆍ군사시설">23의2. 국방ㆍ군사시설</option><option value="방송통신시설">24. 방송통신시설</option><option value="발전시설">25. 발전시설</option><option value="묘지 관련 시설">26. 묘지 관련 시설</option><option value="관광 휴게시설">27. 관광 휴게시설</option><option value="장례시설">28. 장례시설</option><option value="야영장 시설">29. 야영장 시설</option></select><p id="building-use-help" class="hint">건축법 시행령 별표 1의 용도 구분입니다. 세부 용도·입지 허용 여부는 법규 검토에서 확인합니다.</p>
+<form id="search-form"><label for="address">주소 검색</label><textarea id="address" rows="2" maxlength="300" autocomplete="off" placeholder="도로명·지번 주소를 입력하세요" required></textarea>
+<div class="search-actions"><select id="category" aria-label="주소 검색 종류"><option value="ROAD">도로명</option><option value="PARCEL">지번</option></select><button type="submit" id="search">주소 검색 <span>↗</span></button></div></form>
+<div id="connection" class="connection">연결 설정 확인 중</div>
+<button id="reconnect" class="secondary" type="button">서버 다시 연결</button>
+<div id="search-results" aria-live="polite"></div><div id="search-pages" class="paging"></div>
+<div class="section-line"></div><div class="selection-heading"><h2>선택 필지</h2><span id="selection-count" class="count">0</span></div>
+<p class="hint">지도에서 필지를 클릭해 추가하거나 제외하세요. 저장한 선택은 사업경계 검증을 위한 초안입니다.</p>
+<ul id="selected" class="selected-list"></ul>
+<details><summary>필지 ID 직접 입력</summary><p class="hint">보유 자료에서 확인한 19자리 PNU를 입력하세요. 도형 검증은 별도로 필요합니다.</p><div class="manual-row"><input id="pnu" inputmode="numeric" maxlength="19" aria-label="19자리 PNU"><button id="add-pnu" class="secondary" type="button">추가</button></div></details>
+<button id="save" class="save" type="button">프로젝트 저장</button><div id="save-state" class="hint">아직 저장하지 않았습니다.</div>
+</aside>
+<section class="workspace" aria-label="사업대지 지도">
+<section class="workflow-panel" id="workflow-panel" aria-label="프로젝트 작업 안내"><div class="workflow-top"><h2>프로젝트 작업 안내</h2><button id="workflow-refresh" type="button" class="secondary">기록 새로 확인</button></div><p id="workflow-state" role="status">프로젝트를 선택하세요.</p><p class="hint">저장 기록과 실제 적합성 검수는 별개입니다. 필요한 작업명을 누르면 해당 화면으로 이동합니다.</p><details><summary>입력·선택·검사·출력 현황 펼치기</summary><ol id="workflow-list"></ol></details></section>
+<div class="map-heading"><div><span class="eyebrow">SITE EXPLORER</span><h2>주소·필지 지도</h2></div><span class="pill" id="boundary-status">사업경계 미확정</span></div>
+<div id="message" role="status" aria-live="polite">지도에서 위치를 찾으면 주변 필지를 조회합니다.</div>
+<div class="map-wrap"><div id="map"></div><div class="map-empty" id="map-empty"><div class="empty-icon">⌖</div><h3>대지의 위치부터 확인하세요</h3><p>브이월드 연결 후 주소를 검색하면<br>지도와 주변 필지를 확인할 수 있습니다.</p></div><div class="map-legend"><i></i> 조회 필지 <i class="active"></i> 선택 필지 <span>경계·면적은 P02에서 검증</span></div></div>
+<div id="parcel-pages" class="paging"></div>
+<div class="site-summary"><div><span>경계 상태</span><strong id="summary-boundary">미확정</strong><small id="summary-version">선택 필지 검증 전</small></div><div><span>법규 산정 대지면적</span><strong>미정 <em>㎡</em></strong><small>법규·사업방식별 산정 필요</small></div><div><span>공동주택 입지</span><strong>미확인</strong><small>법규·고시 확인 필요</small></div><div><span id="summary-mix-label">초기 구성 선호</span><strong id="summary-mix">59형 30% · 84형 70%</strong><small id="summary-mix-reason">대지별 계획 조건에 따라 조정</small></div></div>
+<section class="boundary-panel" id="boundary-panel" aria-label="대지 좌표·면적 검토">
+<div class="selection-heading"><div><span class="eyebrow">BOUNDARY & AREA LEDGER</span><h2>대지 좌표·면적 검토</h2></div><span id="retention-status" class="pill">자료 준비 전</span></div>
+<p class="hint">먼저 필지 선택을 저장하세요. 조회한 브이월드 도형은 일시 검토하며, 버전 보관에는 직접 작성·소유한 원자료와 보관 근거가 필요합니다.</p>
+<div class="boundary-actions"><button type="button" id="preview-live" class="secondary">조회 필지 면적 검토</button><label class="file-label" for="boundary-file">보유 경계자료 불러오기<input type="file" id="boundary-file" accept=".json,application/json"></label><a href="/static/boundary-input-guide.json" target="_blank" rel="noopener">입력 형식 안내</a></div>
+<p id="boundary-input-state" class="hint">계산용 좌표계와 원본 단위는 자료에서 확인합니다.</p>
+<label class="check-row"><input type="checkbox" id="scope-confirmed"> 저장된 선택 필지 전체가 이번 사업에 포함할 범위입니다.</label>
+<p class="hint">범위 확인은 프로젝트 저장으로 보관합니다. 주소나 선택 필지를 바꾸면 다시 확인합니다.</p>
+<label for="boundary-reason">이번 경계 검토·변경 이유</label><input id="boundary-reason" maxlength="500" value="선택 필지의 좌표·면적 검토">
+<div class="boundary-actions"><button type="button" id="preview-file" class="secondary">불러온 자료 검토</button><button type="button" id="save-boundary">경계 버전 저장</button></div>
+<div id="boundary-message" role="status" aria-live="polite" class="hint">자료가 없거나 미확정인 항목은 계산 완료로 표시하지 않습니다.</div>
+<div id="area-ledger" class="area-ledger"></div><ul id="boundary-warnings" class="hint"></ul>
+<label for="boundary-history">저장한 경계 버전</label><select id="boundary-history"><option value="">저장된 버전 없음</option></select>
+</section>
+<section id="legal-panel" class="legal-panel" aria-label="법규·고시와 적용 조건">
+<div class="selection-heading"><div><span class="eyebrow">LEGAL EVIDENCE & CONDITIONS</span><h2>법규·고시와 적용 조건</h2></div><span class="pill" id="legal-state">적용 기준 미정</span></div>
+<p id="legal-business-scope" class="hint"><strong>기본 검토: 일반 신축</strong> · 재개발·재건축·소규모 정비사업별 검토와 해당 특례는 후속 확장입니다.</p>
+<p class="hint">일반 신축에 적용되는 공식 근거를 수집합니다. 고시 도면·변경 이력·인허가 경로·공간 적용성을 확인하기 전에는 법정 수치나 입지 적합성으로 확정하지 않습니다.</p>
+<div class="selection-heading"><h3>선택 필지별 토지이음 갑지·공식자료</h3><span id="parcel-evidence-state" class="pill">필지를 선택하세요</span></div><p class="hint">필지별 갑지에서 지구단위계획·사업지구 계획을 먼저 추적하고, 관할 조례와 상위 법령을 연결해 검토합니다. 지정이 확인되지 않은 필지는 토지이음 행위제한의 건폐율·용적률 관련 조문을 기본 검토자료로 함께 봅니다. 후보 수집·검토 순서는 법적 우열이나 적용 확정이 아니며, 조회 면적·수치는 계산에 자동 적용하지 않습니다.</p><div id="parcel-evidence" aria-live="polite"></div>
+<div class="legal-context"><div><label for="legal-date">법규 검토 기준일</label><input id="legal-date" type="date"></div><div><label for="legal-route">일반 신축 인허가 경로</label><input id="legal-route" maxlength="150" readonly placeholder="대지·계획 규모 확인 후 검토"></div></div>
+<details id="legal-manual"><summary>공식자료 추가 검색</summary><div class="legal-search"><label for="legal-provider">추가 자료 조회</label><div class="legal-search-row"><select id="legal-provider" aria-label="법규 자료 제공처"><option value="EUM">토지이음 고시</option><option value="LAW">법령 MCP · 법령</option><option value="ORDIN">법령 MCP · 조례</option></select><input id="legal-query" placeholder="갑지 외 추가 근거 검색" maxlength="150" aria-label="법규 검색어"><button type="button" id="legal-search">조회</button></div><p class="hint" id="legal-connection">자동 조회에서 누락된 자료를 추가로 검색합니다. 검색 결과만으로 필지 적용을 확정하지 않습니다.</p>
+<div class="legal-suggestions"><button type="button" data-law="LAW|국토의 계획 및 이용에 관한 법률">국토계획법</button><button type="button" data-law="LAW|건축법 시행령">건축법 시행령</button></div>
+<div id="legal-results" aria-live="polite"></div><div id="legal-pages" class="paging"></div></div></details>
+<details><summary>선택한 근거 후보 펼치기</summary><p class="hint">서지와 검토 상태만 버전으로 보관합니다. 본문·첨부·발췌·추출 숫자는 일시 검토하며, 다시 열면 원문 조회가 필요합니다.</p><ul id="legal-selected" class="legal-selected"></ul></details>
+<details id="scenario-panel"><summary>인센티브 가정 계산</summary><p class="hint">사용자가 입력한 기본값·상한·조건으로 계산하는 가정입니다. 법정 용적률과 입지 판정은 바뀌지 않습니다. 표 순서로 연산한 뒤 가정 상한을 적용합니다.</p><div class="legal-context"><div><label for="scenario-base">가정 기본 용적률 (%)</label><input id="scenario-base" type="number" min="0" max="10000" step="0.0001"></div><div><label for="scenario-cap">가정 상한 (%)</label><input id="scenario-cap" type="number" min="0" max="10000" step="0.0001"></div></div><div id="scenario-steps"></div><div class="boundary-actions"><button type="button" id="scenario-add" class="secondary">조건 추가</button><button type="button" id="scenario-calculate" class="secondary">가정 계산</button></div><p id="scenario-result" class="hint" role="status">가정 없음</p></details>
+<label for="legal-reason">이번 근거 검토·변경 이유</label><input id="legal-reason" maxlength="500" value="공식 근거 후보 수집과 미확정 조건 검토">
+<div class="boundary-actions"><button type="button" id="legal-preview" class="secondary">원문 조회·규칙표 초안 검토</button><button type="button" id="legal-save">규칙표 초안 버전 저장</button></div>
+<p id="legal-message" role="status" aria-live="polite" class="hint">프로젝트를 열거나 저장한 뒤 검토하세요.</p><div id="legal-ledger" class="area-ledger"></div><ul id="legal-missing" class="hint"></ul><details><summary>수집 상태·미검증 발췌 상세</summary><div id="legal-source-reviews"></div></details>
+<label for="legal-history">저장한 규칙표 초안</label><select id="legal-history"><option value="">저장된 초안 없음</option></select>
+</section>
+<section class="library-panel" id="library-panel" aria-label="주동 기준층 라이브러리">
+<div class="selection-heading"><div><span class="eyebrow">BUILDING FLOOR LIBRARY</span><h2>주동 기준층 라이브러리</h2></div><span id="library-state" class="pill">자료 준비 전</span></div>
+<p class="hint">단위세대·코어·공용부·창을 포함한 완성 기준층을 등록합니다. 원도면을 자동 설계하거나 변환하지 않습니다. 도형과 면적표 검토는 법규·구조 적합 판정과 별개입니다.</p>
+<div class="boundary-actions"><label class="file-label" for="template-file">보유 주동 JSON 불러오기<input type="file" id="template-file" accept=".json,application/json"></label><a href="/static/building-input-guide.html" target="_blank" rel="noopener">입력 안내</a><a href="/static/building-example.json" download>합성 시험 예제 JSON</a></div>
+<label for="template-editor">주동 입력 자료</label><textarea id="template-editor" rows="10" spellcheck="false" placeholder="입력 안내에 따라 작성한 보유 주동 자료를 불러오거나 붙여 넣으세요."></textarea>
+<div class="library-original"><label for="original-file">보유 원도면 대조용 파일 · 일시 열람</label><input id="original-file" type="file" accept=".pdf,.png,.jpg,.jpeg"><p id="original-hash" class="hint">원도면은 서버에 전송·저장하지 않습니다. 파일 해시와 검토 기록만 연결합니다.</p><div id="original-preview"></div></div>
+<div class="legal-context"><div><label for="template-reviewer">원도면 대조 검토자</label><input id="template-reviewer" maxlength="100"></div><div><label for="template-review-date">검토일</label><input id="template-review-date" type="date"></div></div>
+<label class="check-row"><input id="template-reviewed" type="checkbox"> 보유 자료의 이용·보관 권한과 원도면·입력 형상·면적표를 대조했습니다.</label><p class="hint">검토자 확인은 사용자 검토 기록입니다. 앱의 독립적인 인허가·안전 인증을 뜻하지 않습니다. 미검토 자료도 보유 권한이 있으면 미완성 버전으로 보관할 수 있습니다.</p>
+<div class="boundary-actions"><button id="template-preview" type="button" class="secondary">주동 검토</button><button id="template-save" type="button">새 주동 버전 저장</button></div>
+<p id="library-message" role="status" aria-live="polite" class="hint">프로젝트를 열거나 저장한 뒤 보유 자료를 등록하세요. 합성 시험 자료는 실제 프로젝트에서 거부합니다.</p>
+<div class="library-drawing"><label for="template-plan">평면 보기</label><select id="template-plan"><option value="">평면 없음</option></select><svg id="template-svg" role="img" aria-label="서버 검토 주동 평면" viewBox="0 0 100 50"></svg><p class="hint">녹색 59형 · 파랑 84형 · 황색 코어 · 회색 공용부/벽 · 보라 서비스</p></div>
+<div id="template-ledger" class="area-ledger"></div><div id="template-floors" class="library-floors"></div><ul id="template-missing" class="hint"></ul>
+<label for="template-history">저장한 주동 버전</label><select id="template-history"><option value="">저장된 버전 없음</option></select>
+<h3>배치 계산에 사용할 버전 선택</h3><p class="hint">기하 자료 검토가 끝난 버전만 선택합니다. 새 버전을 저장해도 선택한 과거 버전은 자동 교체하지 않습니다.</p><div id="library-catalog"></div><button id="library-select" class="secondary" type="button">선택 버전 저장</button>
+<details><summary>대지별 구성 비교 · 계획 조건 우선</summary><p class="hint">선택한 주동의 동 수를 입력해 비교합니다. 아래 선택은 비교 실험이며 실제 프로젝트 정수정책을 승인하지 않습니다.</p><label for="mix-policy">비교 정책</label><select id="mix-policy"><option value="">정책 미선택</option><option value="EXACT_3_7">정확한 3:7</option><option value="NEAREST_INTEGER">가장 가까운 정수 구성 · 비교용</option><option value="EXPLICIT_TOLERANCE">명시한 허용오차 · 비교용</option></select><label for="mix-tolerance">비교 허용오차 (%p) · 해당 정책에서만 입력</label><input id="mix-tolerance" type="number" min="0" max="100" step="0.0001"><button id="mix-check" class="secondary" type="button">구성 비교</button><p id="mix-result" class="hint" role="status">적용 구성 정책 확인</p></details>
+</section>
+<section id="evaluation-panel" class="evaluation-panel" aria-label="독립 배치·규칙 평가">
+<div class="selection-heading"><div><span class="eyebrow">INDEPENDENT EVALUATION</span><h2>배치·규칙 독립 평가</h2></div><span class="pill" id="evaluation-state">평가 준비 전</span></div>
+<p class="hint">선택한 주동 버전을 원점·각도에 배치하고 서버가 형상·층별 원장·필수 규칙을 다시 계산합니다. 시험 조건은 실제 대지의 법정 기준이 아닙니다. 자동 최대화 탐색은 다음 단계입니다.</p>
+<div class="boundary-actions"><button id="evaluation-example" class="secondary" type="button">시험 주동으로 배치 불러오기</button><label class="file-label" for="evaluation-file">배치 JSON 불러오기<input id="evaluation-file" type="file" accept=".json,application/json"></label><a href="/static/evaluation-input-guide.html" target="_blank" rel="noopener">평가 범위 안내</a></div>
+<details id="evaluation-input-details"><summary>배치·시험 조건 고급 입력</summary><label for="evaluation-editor">배치 입력 JSON</label><textarea id="evaluation-editor" rows="10" spellcheck="false"></textarea></details>
+<div class="boundary-actions"><button id="evaluation-preview" class="secondary" type="button">독립 평가</button><button id="evaluation-save" type="button">평가 버전 저장</button></div>
+<p id="evaluation-message" class="hint" role="status" aria-live="polite">프로젝트를 열고 주동 버전을 선택하세요.</p>
+<svg id="evaluation-svg" role="img" aria-label="독립 평가 배치 평면" viewBox="0 0 100 50"></svg>
+<div id="evaluation-ledger" class="area-ledger"></div><h3>필수 검사와 범위</h3><p class="hint">PASS는 표시한 검사 범위에만 해당합니다. FAIL은 다른 점수로 상쇄하지 않으며 자료 부족은 UNKNOWN, 근거 있는 비적용만 NOT_APPLICABLE입니다.</p><div id="evaluation-checks" class="evaluation-table"></div>
+<h3>미정 항목</h3><ul id="evaluation-unknown" class="hint"></ul><details><summary>주차 산정·올림·종류별 내역</summary><div id="evaluation-parking"></div></details><details><summary>표본 그림자 진단</summary><div id="evaluation-shadow"></div></details>
+<div id="evaluation-version" class="evaluation-version"></div><label for="evaluation-history">저장한 불변 평가 버전</label><select id="evaluation-history"><option value="">저장한 평가 없음</option></select>
+</section>
+<section class="layout-search-panel" id="layout-search-panel" aria-label="세대수 최대화 탐색">
+<div class="selection-heading"><div><span class="eyebrow">LAYOUT SEARCH</span><h2>세대수 최대화 탐색</h2></div><span class="pill" id="search-run-state">탐색 준비 전</span></div>
+<p class="hint">등록한 주동·층 구성·좌표·각도 범위에서 배치를 생성하고 P05가 독립 재검사합니다. 검사 범위 통과안과 미정 항목이 남은 조건부 안을 구분합니다. 실제 사업의 최대 세대수·인허가 가능 확정이 아닙니다.</p>
+<div class="boundary-actions"><button class="secondary" id="search-run-example" type="button">시험 탐색 범위 불러오기</button><label class="file-label" for="search-run-file">탐색 JSON 불러오기<input id="search-run-file" type="file" accept=".json,application/json"></label><a href="/static/layout-search-guide.html" target="_blank" rel="noopener">탐색 범위와 한계</a></div>
+<details><summary>유한 탐색 범위 고급 입력</summary><label for="search-run-editor">고정할 탐색 조건 JSON</label><textarea id="search-run-editor" rows="10" spellcheck="false"></textarea></details>
+<div class="boundary-actions"><button id="search-run-create" type="button">새 탐색 생성</button><button id="search-run-step" class="secondary" type="button">한 묶음 진행</button><button id="search-run-continue" type="button">계속 탐색</button><button id="search-run-pause" class="secondary" type="button">일시정지</button><button id="search-run-cancel" class="secondary" type="button">실행 취소</button></div>
+<p class="hint">계속 탐색은 별도 로컬 워커에서 실행되어 창을 닫아도 이어집니다. PC 종료·절전 후에는 앱을 다시 열어 복구 상태를 확인하세요. 자원 한도는 일시정지 사유이며 성공 종료가 아닙니다.</p><p id="search-run-message" class="hint" role="status" aria-live="polite">입력 버전을 준비하세요.</p>
+<p id="search-job-state" role="status">백그라운드 실행 전</p><button id="search-run-recover" class="secondary" type="button">정상 저장점 복구</button>
+<div id="search-run-ledger" class="area-ledger"></div><svg id="search-run-svg" role="img" aria-label="탐색 후보 배치" viewBox="0 0 100 50"></svg>
+<h3>검사 범위 통과 후보</h3><div id="search-run-verified" class="search-candidates"></div><h3>중요 항목 미정 · 조건부 후보</h3><div id="search-run-conditional" class="search-candidates"></div>
+<details><summary>실패 병목과 증명 범위</summary><ul id="search-run-bottlenecks"></ul><pre id="search-run-proof"></pre></details>
+<label for="search-run-history">저장한 탐색 실행</label><select id="search-run-history"><option value="">저장된 탐색 없음</option></select>
+<h3>후보 비교 · 지상 배치 선택</h3><p class="hint">후보의 ‘비교에 추가’로 최대 두 안을 나란히 봅니다. 3D는 등록된 층 외곽을 표현한 기획 모형입니다. 미정 항목과 실제 법규 검수 상태는 선택 후에도 유지됩니다.</p>
+<div class="boundary-actions"><label for="search-compare-view">보기</label><select id="search-compare-view"><option value="2D">2D 평면</option><option value="3D">3D 층 모형</option></select><button id="search-compare-clear" class="secondary" type="button">비교 비우기</button></div>
+<div id="search-compare" class="search-candidates"></div>
+<label><input id="search-select-conditional" type="checkbox"> 미정 항목을 유지하는 조건부 선택임을 확인합니다.</label>
+<h3>고정한 지상 선택 버전</h3><select id="search-selection-history"><option value="">선택 버전 없음</option></select><p id="search-selection-status" class="hint"></p><pre id="search-selection-summary"></pre><details><summary>선택 버전 식별 정보</summary><pre id="search-selection-identity"></pre></details>
+</section>
+<section class="parking-panel" id="parking-panel" aria-label="단층 지하주차장">
+<div class="selection-heading"><div><span class="eyebrow">SINGLE LEVEL PARKING</span><h2>단층 지하주차장</h2></div><span class="pill" id="parking-state">지상 선택 필요</span></div>
+<p class="hint">고정한 지상 배치에서 코어를 받아 지하 공간·차량·구조 가정과 별도로 검사합니다. 표시한 모델의 유효 구획과 실제 법정 주차 수용량은 구분합니다.</p>
+<p id="parking-ground" class="hint"></p><p id="parking-message" role="status" aria-live="polite">지상 선택 버전을 먼저 고정하세요.</p>
+<div class="boundary-actions"><button id="parking-example" class="secondary" type="button">시험 지하 입력 불러오기</button><label class="file-label">지하 JSON 불러오기<input id="parking-file" type="file" accept=".json,application/json"></label><a href="/static/parking-guide.html" target="_blank" rel="noopener">지원 범위와 한계</a></div>
+<details><summary>지하 외곽·램프·차량·구조·코어 연결 입력</summary><label for="parking-context-editor">보관할 지하 입력 JSON</label><textarea id="parking-context-editor" rows="10" spellcheck="false"></textarea></details>
+<div class="boundary-actions"><button id="parking-context-save" type="button">지하 입력 버전 저장</button><label for="parking-context-history">저장한 지하 입력</label><select id="parking-context-history"><option value="">저장한 입력 없음</option></select></div>
+<details><summary>주차열 생성 범위</summary><label for="parking-rows-editor">유한 직교열 입력 JSON</label><textarea id="parking-rows-editor" rows="7" spellcheck="false"></textarea></details>
+<div class="boundary-actions"><button id="parking-generate" type="button">단층 후보 생성·검사</button><button id="parking-preview" class="secondary" type="button">후보 독립 재검사</button><button id="parking-save" class="secondary" type="button">주차 후보 버전 저장</button></div>
+<details><summary>후보 형상·경로 고급 입력</summary><label for="parking-candidate-editor">검사할 후보 JSON</label><textarea id="parking-candidate-editor" rows="8" spellcheck="false"></textarea></details>
+<div id="parking-ledger" class="area-ledger"></div>
+<label for="parking-stall">구획별 검사·차량 포락선</label><select id="parking-stall"><option value="">전체 구획</option></select>
+<svg id="parking-svg" role="img" aria-label="단층 주차 후보와 구조 예약" viewBox="0 0 180 70"></svg>
+<p class="hint">초록: 모델 검사 통과 · 빨강: 제외 · 노랑: 미검증 · 회색: 구조 예약 · 파랑: 보행 · 윤곽선: 선택 구획의 진입/후진·진출 포락선</p>
+<div id="parking-checks"></div><h3>종류별 시험 요구량</h3><div id="parking-quotas"></div>
+<details><summary>램프·구조 가정과 미검증 항목</summary><div id="parking-structure"></div></details>
+<label for="parking-plan-history">저장한 주차 후보</label><select id="parking-plan-history"><option value="">저장한 후보 없음</option></select>
+</section>
+
+<section class="parking-panel integration-panel" id="integration-panel" aria-label="다층 지상 지하 통합">
+<div class="selection-heading"><div><span class="eyebrow">MULTILEVEL INTEGRATION</span><h2>지상·지하 통합</h2></div><span class="pill" id="integration-state">입력 준비</span></div>
+<p class="hint">층마다 독립 형상·기준고를 검사하고 지상 진입·진출과 수직 코어가 연결된 구획만 집계합니다. 시험 요구를 충족해도 실제 법정 공급·구조 안전·굴착량은 미정입니다.</p>
+<p id="integration-message" role="status" aria-live="polite"></p>
+<div class="boundary-actions"><label for="integration-base">기준 지하 입력</label><select id="integration-base"></select><button id="integration-example" type="button" class="secondary">2층 시험 입력 불러오기</button><label class="file-label">통합 JSON 불러오기<input id="integration-file" type="file" accept=".json,application/json"></label><a href="/static/integration-guide.html" target="_blank" rel="noopener">지원 범위와 한계</a></div>
+<details><summary>층·램프·슬래브·수직 코어 입력</summary><label for="integration-editor">통합 입력 JSON</label><textarea id="integration-editor" rows="12" spellcheck="false"></textarea></details>
+<div class="boundary-actions"><button id="integration-preview" type="button">다층 후보 생성·독립 검사</button><button id="integration-save" type="button" class="secondary">통합 버전 저장</button></div>
+<div id="integration-ledger" class="area-ledger"></div>
+<div class="boundary-actions"><label for="integration-floor">검토 층</label><select id="integration-floor"></select><label for="integration-stall">구획·차량 경로</label><select id="integration-stall"></select></div>
+<svg id="integration-svg" role="img" aria-label="선택 층의 주차 구획과 슬래브 개구"></svg>
+<p class="hint">초록: 연결 모델 유효 · 빨강: 제외 · 노랑: 미검증 · 흰색: 슬래브 개구. 구획을 선택하면 진입·후진 진출 경로가 표시됩니다.</p>
+<h3>램프 기준고 연결</h3><svg id="integration-section" role="img" aria-label="램프 x z 투영 단면" style="height:180px"></svg><p class="hint">x-z 투영 · 수직 표시 배율 10배 · 시공 단면이나 3D 구조 설계가 아닙니다.</p>
+<div id="integration-floor-checks"></div><details><summary>통합 검사·종류별 요구·전이 의심</summary><div id="integration-checks"></div></details><div id="integration-feedback"></div>
+<label for="integration-history">저장한 통합 버전</label><select id="integration-history"></select>
+</section>
+<section class="parking-panel export-panel" id="export-panel" aria-label="통합 출력과 재개">
+<div class="selection-heading"><div><span class="eyebrow">INTEGRATED OUTPUT</span><h2>통합 출력·재개</h2></div><span class="pill" id="export-state">출력 준비</span></div>
+<p class="hint">같은 원장과 고정 버전으로 배치도·3D 매스·층별 표·지하 기획도·법규 근거·미검증·DXF·재개 파일을 묶습니다. 시험·가정·미정은 출력에서도 유지합니다.</p><p id="export-message" role="status" aria-live="polite"></p>
+<div class="boundary-actions"><label for="export-integration">출력할 통합 버전</label><select id="export-integration"></select><label><input id="export-history-mode" type="checkbox"> 과거 입력 기록으로 명시</label><button id="export-create" type="button">검사·출력 버전 준비</button><button id="export-download" class="secondary" type="button">통합 ZIP 다운로드</button></div>
+<div id="export-failures" class="message error" hidden aria-live="polite"></div>
+<div id="export-ledger" class="area-ledger"></div><label for="export-history">저장한 출력</label><select id="export-history"></select><ul id="export-files"></ul>
+<details><summary>선택 버전·좌표·파일 식별 정보</summary><pre id="export-identity" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
+<iframe id="export-report" title="통합 기획 기록 미리보기" sandbox="allow-scripts" hidden style="width:100%;height:620px;border:1px solid #dce4dc"></iframe>
+<iframe id="export-mass" title="기획 3D 매스 미리보기" sandbox="allow-scripts" hidden style="width:100%;height:570px;border:1px solid #dce4dc"></iframe>
+<details><summary>가정과 미검증 범위</summary><div id="export-unknown"></div></details>
+<h3>프로젝트 재개</h3><p class="hint">프로젝트 ID와 원본 버전 이력을 보존합니다. 같은 ID의 다른 저장본은 덮어쓰지 않으며 복원한 결과는 과거 기록으로 취급해 다시 검사합니다. 워커는 자동 시작하지 않습니다.</p>
+<div class="boundary-actions"><button id="export-resume-download" class="secondary" type="button">현재 프로젝트 재개 파일 저장</button><label class="file-label">재개 JSON 불러오기<input id="resume-file" type="file" accept=".json,application/json"></label><label for="resume-class">복원할 자료 구분</label><select id="resume-class"><option value="">직접 선택</option><option value="REAL">실제 프로젝트</option><option value="SYNTHETIC_TEST">시험 프로젝트</option></select><button id="resume-inspect" type="button" class="secondary">재개 파일 검사</button><button id="resume-restore" type="button" class="secondary">검사한 입력·이력 복원</button></div>
+<pre id="resume-info" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><a href="/static/export-guide.html" target="_blank" rel="noopener">출력·복원 범위와 사용법</a>
+</section>
+<footer>조회 도형은 연속지적도 참고자료입니다. 사업경계·면적·법규 적합성은 후속 검증으로 확정합니다.</footer>
+</section>
+</main></body></html>

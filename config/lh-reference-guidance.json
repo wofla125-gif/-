@@ -1,0 +1,201 @@
+{
+  "version": "lh-reference-drawing-1",
+  "reviewed_on": "2026-10-30",
+  "scope": "USER_SUPPLIED_REFERENCE_NOT_LEGAL_OR_LH_APPROVAL",
+  "sources": [
+    {
+      "source_id": "LH_ARCH_GUIDELINE_3249",
+      "sha256": "596724fb6feeae6084a8db5fb512811ce682b0c2c07b212b48989d6a4f7ff9cd",
+      "verified_title": "설계지침(건축)",
+      "edition": "제17차 개정",
+      "document_number": "제3249호",
+      "effective_date_in_source": "2024-11-27",
+      "document_type": "LH_DESIGN_GUIDELINE_NOT_STATUTE",
+      "currentness_as_of_review": "NOT_VERIFIED"
+    },
+    {
+      "source_id": "LH_ARCH_STANDARD_DETAILS_2025",
+      "sha256": "f4cc399902ed400910abca27e3102de95812da7a9b19e0a0c1620f1103197bc3",
+      "verified_title": "2025 표준상세도 건축",
+      "filename_version": "V2025.01",
+      "document_type": "LH_STANDARD_CONSTRUCTION_DETAILS_WITH_EXAMPLES_NOT_STATUTE",
+      "effective_date_in_source": null,
+      "currentness_as_of_review": "NOT_VERIFIED"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "LH-R03",
+      "topic": "building_form_and_height",
+      "summary_ko": "제10조는 주거동 형태·규모·층수·동길이·접근형식·공유면적을 함께 계획하고 건물 높이와 층고·천장고·계단 단면을 고려하도록 한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제10조 제1항 제1~4호",
+          "hwp_stream": "BodyText/Section1",
+          "record_start_1based": 406,
+          "record_end_1based": 458,
+          "uncompressed_record_start_byte": 17323,
+          "uncompressed_record_end_start_byte": 20009,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R04",
+      "topic": "site_plan_sheet",
+      "summary_ko": "제11조 도서표의 배치도 작성내용에는 축척·방위, 대지/건축선, 접도 위치·폭, 경계와 건축물 간 거리, 조경·주출입구 등이 있다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제11조 제4항 기본설계 도서표: 개요/배치도",
+          "hwp_stream": "BodyText/Section1",
+          "record_start_1based": 477,
+          "record_end_1based": 666,
+          "uncompressed_record_start_byte": 21165,
+          "uncompressed_record_end_start_byte": 26879,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R05",
+      "topic": "project_metrics",
+      "summary_ko": "제11조 개요·면적표에는 대지/건축/연면적·지하층 면적, 건폐율·용적률, 층수·규모, 형별 세대수·주차를 구분한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제11조 제4항 기본설계 도서표: 설계개요·면적표·주차계획",
+          "hwp_stream": "BodyText/Section1",
+          "record_start_1based": 540,
+          "record_end_1based": 670,
+          "uncompressed_record_start_byte": 23178,
+          "uncompressed_record_end_start_byte": 27621,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R06",
+      "topic": "floor_and_core_views",
+      "summary_ko": "제11조 도서표는 지하·1층·2층·기준층·지붕·옥탑 평면 및 지하/1층/기준층/옥탑 코어 평면을 구분한다. 층별 평면에는 벽·창·방화문·계단·승강기·PD·세대구획·출입구 등을 표시한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제11조 제4항 기본설계 도서표: 평면도",
+          "hwp_stream": "BodyText/Section1",
+          "record_start_1based": 750,
+          "record_end_1based": 981,
+          "uncompressed_record_start_byte": 30246,
+          "uncompressed_record_end_start_byte": 37543,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R09",
+      "topic": "parking_demand_scope",
+      "summary_ko": "제40조는 주택 규모·지역·종류·조례·공공주택 종류와 주택 외 시설을 나누어 주차 설치기준을 설명한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제40조 제1~4항 및 공공주택 업무처리지침 연결",
+          "hwp_stream": "BodyText/Section2",
+          "record_start_1based": 7733,
+          "record_end_1based": 7897,
+          "uncompressed_record_start_byte": 296783,
+          "uncompressed_record_end_start_byte": 303537,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R10",
+      "topic": "parking_access_and_pedestrians",
+      "summary_ko": "제41조는 램프 주변 시선 방해·전조등 피해·놀이터 인접을 검토하고 차량 완충공간과 보행동선을 고려하며 진출입구를 분산 검토하도록 한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제41조 제1항 제3호 1~4목",
+          "hwp_stream": "BodyText/Section2",
+          "record_start_1based": 8975,
+          "record_end_1based": 8991,
+          "uncompressed_record_start_byte": 341819,
+          "uncompressed_record_end_start_byte": 342485,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        },
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제41조 제1항 제5호",
+          "hwp_stream": "BodyText/Section2",
+          "record_start_1based": 9114,
+          "record_end_1based": 9122,
+          "uncompressed_record_start_byte": 349735,
+          "uncompressed_record_end_start_byte": 350073,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R16",
+      "topic": "landscape_over_basement",
+      "summary_ko": "제41조는 인공지반 상부 조경 배수와 관련 공종 협의를, 제51조는 토피·대형목 개별 구조검토와 조경하중을 고려한 구조계산 확인을 요구한다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제41조 제1항 제4호",
+          "hwp_stream": "BodyText/Section2",
+          "record_start_1based": 9055,
+          "record_end_1based": 9107,
+          "uncompressed_record_start_byte": 346515,
+          "uncompressed_record_end_start_byte": 349469,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        },
+        {
+          "source_id": "LH_ARCH_GUIDELINE_3249",
+          "clause": "제51조 제1항 제1호",
+          "hwp_stream": "BodyText/Section2",
+          "record_start_1based": 14460,
+          "record_end_1based": 14563,
+          "uncompressed_record_start_byte": 563542,
+          "uncompressed_record_end_start_byte": 567436,
+          "verification": "PARAGRAPH_RECORD_TEXT_CHECKED_NOT_NATIVE_PAGE_RENDERED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    },
+    {
+      "id": "LH-R17",
+      "topic": "standard_core_examples",
+      "summary_ko": "표준상세도 DA-74-001~003은 복도식 판상형·탑상형 및 계단실형 코어 예시와 주동 KEY PLAN을 제시한다. 계단·승강기·홀·PD/EPS·문 개폐와 층별 진입 차이를 확인할 수 있다.",
+      "locators": [
+        {
+          "source_id": "LH_ARCH_STANDARD_DETAILS_2025",
+          "pdf_page_1based": 404,
+          "printed_page": 395,
+          "drawing_codes": [
+            "DA-74-001"
+          ],
+          "verification": "FULL_PAGE_RENDER_VISUALLY_CHECKED"
+        },
+        {
+          "source_id": "LH_ARCH_STANDARD_DETAILS_2025",
+          "pdf_page_1based": 405,
+          "printed_page": 396,
+          "drawing_codes": [
+            "DA-74-002",
+            "DA-74-003"
+          ],
+          "verification": "FULL_PAGE_RENDER_VISUALLY_CHECKED"
+        }
+      ],
+      "site_applicability": "NOT_REVIEWED"
+    }
+  ]
+}

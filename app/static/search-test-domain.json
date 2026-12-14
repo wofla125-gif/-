@@ -1,0 +1,405 @@
+{
+  "name": "SYNTHETIC_TEST P06 반복 배치 탐색",
+  "data_class": "SYNTHETIC_TEST",
+  "unit": "m",
+  "axis_order": "xy",
+  "grid": {
+    "x_min_m": 10.0,
+    "x_max_m": 290.0,
+    "y_min_m": 20.0,
+    "y_max_m": 100.0,
+    "step_m": "40"
+  },
+  "rotations_deg": [
+    0.0,
+    90.0
+  ],
+  "max_buildings": 20,
+  "strategy": "HEURISTIC",
+  "seed": 42,
+  "diversity_distance_m": 5.0,
+  "test_context": {
+    "data_class": "SYNTHETIC_TEST",
+    "coordinate_system": "LOCAL_METRE",
+    "source": {
+      "id": "p05_owned",
+      "title": "SYNTHETIC_TEST 평가기 회귀 대지·규칙",
+      "provider": "프로젝트 자체 작성",
+      "reference": "local-synthetic-p05",
+      "as_of": "2026-10-21",
+      "acquired_on": "2026-10-21",
+      "retention": "USER_OWNED",
+      "rights_basis": "개발 시험을 위해 독자 작성한 좌표·가정. 실제 필지 또는 법정 수치가 아님",
+      "data_class": "SYNTHETIC_TEST",
+      "source_accuracy_m": 0
+    },
+    "site_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            360.0,
+            0.0
+          ],
+          [
+            360.0,
+            160.0
+          ],
+          [
+            0.0,
+            160.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            360.0,
+            0.0
+          ]
+        ]
+      ]
+    },
+    "regulatory_site_area_m2": 57600,
+    "roads": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              380.0,
+              -10.0
+            ],
+            [
+              380.0,
+              0.0
+            ],
+            [
+              -20.0,
+              0.0
+            ],
+            [
+              -20.0,
+              -10.0
+            ],
+            [
+              380.0,
+              -10.0
+            ]
+          ]
+        ]
+      }
+    ],
+    "buildable_geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            355.0,
+            5.0
+          ],
+          [
+            355.0,
+            155.0
+          ],
+          [
+            5.0,
+            155.0
+          ],
+          [
+            5.0,
+            5.0
+          ],
+          [
+            355.0,
+            5.0
+          ]
+        ]
+      ]
+    },
+    "rules": [
+      {
+        "kind": "BOUNDARY_SETBACK",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 5
+      },
+      {
+        "kind": "ROAD_SETBACK",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 5
+      },
+      {
+        "kind": "BUILDING_SEPARATION",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 12
+      },
+      {
+        "kind": "HEIGHT",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 20
+      },
+      {
+        "kind": "STOREYS",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 6
+      },
+      {
+        "kind": "COVERAGE",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 25
+      },
+      {
+        "kind": "FAR",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 실제 대지 법규 아님",
+        "value": 120
+      },
+      {
+        "kind": "USE_ELIGIBILITY",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님",
+        "allowed": true
+      },
+      {
+        "kind": "BUILDING_LINE",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님"
+      },
+      {
+        "kind": "FACILITIES",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님"
+      },
+      {
+        "kind": "PARKING_DEMAND",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님"
+      },
+      {
+        "kind": "SUNLIGHT",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님"
+      },
+      {
+        "kind": "FIRE_EGRESS_ACCESS",
+        "applicability": "APPLIES",
+        "evidence": {
+          "reference": "local-synthetic-p05",
+          "reference_date": "2026-10-21",
+          "scope": "SYNTHETIC_TEST 모델 내부에만 적용",
+          "procedure": "테스트 조건을 명시한 좌표·층별 원장·면적·산식에 적용. 법정 기준 아님"
+        },
+        "reason": "독자 합성 시험 조건 · 법규 인증 아님"
+      }
+    ],
+    "area_policy": {
+      "coverage_components": [
+        "UNIT",
+        "CORE",
+        "COMMON",
+        "SERVICE",
+        "WALL"
+      ],
+      "far_components_by_floor_kind": {
+        "RESIDENTIAL": [
+          "UNIT",
+          "CORE",
+          "COMMON",
+          "WALL"
+        ],
+        "PILOTIS": [],
+        "ROOF": [],
+        "OTHER": []
+      }
+    },
+    "parking_policy": {
+      "residential_bands": [
+        {
+          "min_exclusive_m2": "0",
+          "max_exclusive_m2": "60",
+          "per_dwelling_minimum": "1.0"
+        },
+        {
+          "min_exclusive_m2": "60",
+          "max_exclusive_m2": null,
+          "per_dwelling_minimum": "1.2"
+        }
+      ],
+      "non_residential_rates": [
+        {
+          "use_code": "SHOP",
+          "area_divisor_m2": "150"
+        }
+      ],
+      "rounding_scope": "PROJECT",
+      "quotas": [
+        {
+          "kind": "EV",
+          "fraction": "0.1",
+          "included_in_total": true
+        },
+        {
+          "kind": "ACCESSIBLE",
+          "fraction": "0.04",
+          "included_in_total": true
+        }
+      ]
+    },
+    "mix_policy": "EXACT_3_7",
+    "facilities": [
+      {
+        "id": "landscape",
+        "kind": "LANDSCAPE",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                80.0,
+                120.0
+              ],
+              [
+                80.0,
+                145.0
+              ],
+              [
+                20.0,
+                145.0
+              ],
+              [
+                20.0,
+                120.0
+              ],
+              [
+                80.0,
+                120.0
+              ]
+            ]
+          ]
+        }
+      }
+    ],
+    "facility_needs": [
+      {
+        "kind": "LANDSCAPE",
+        "min_dwelling_trigger": 0,
+        "base_area_m2": 0,
+        "per_dwelling_area_m2": 5
+      }
+    ],
+    "sun_samples": [
+      {
+        "direction_to_sun": [
+          0,
+          0.7071067811865476,
+          0.7071067811865476
+        ],
+        "represented_minutes": 30
+      },
+      {
+        "direction_to_sun": [
+          0,
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "represented_minutes": 30
+      }
+    ],
+    "sun_probes": [
+      {
+        "id": "probe_front",
+        "point": [
+          12,
+          18,
+          1.5
+        ]
+      }
+    ]
+  },
+  "change_reason": "독자 작성 대지·시험 규칙·등록 층 구성으로 생성/P05 재검사. 실제 최대 세대수 산출 아님",
+  "template_keys": [
+    "test59_pair",
+    "test84_pair",
+    "test_mix_top",
+    "test59_pair_low",
+    "test84_pair_low"
+  ]
+}

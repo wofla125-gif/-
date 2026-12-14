@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100">
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<style>text{font-family:Malgun Gothic,sans-serif;fill:#16283b} .label{font-size:15px} .small{font-size:13px} .warn{fill:#a43c19;font-weight:bold}</style>
+<text x="40" y="44" font-size="26" font-weight="bold">SYNTHETIC_TEST 84형 4층 층 구성 시험</text>
+<text x="40" y="76" class="warn">시험 전용 · 실제 설계/법규/구조 미검토 · NOT FOR CONSTRUCTION</text>
+<text x="40" y="104" class="label">독자 작성 개략 평면 | 청색: 59형 · 녹색: 84형 · 회색: 코어 · 황색: 서비스 · 점선: 접근 경로</text>
+<text x="40" y="130" class="small">단위 m / 로컬 X 동·Y 북 / 치수·층고는 시험 가정 / 내부 실 구획은 설명용이며 엔진 집계에 사용하지 않음</text>
+<text x="40" y="180" font-size="20" font-weight="bold">PILOTIS / 1층 0세대</text>
+<path d="M770.000,455.000 L770.000,220.000 L70.000,220.000 L70.000,455.000 L770.000,455.000 Z" fill="#fff" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M505.000,455.000 L505.000,405.000 L335.000,405.000 L335.000,455.000 L505.000,455.000 Z" fill="#f0f2f5" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M335.000,405.000 L335.000,220.000 L340.000,220.000 L340.000,405.000 L335.000,405.000 Z M500.000,405.000 L500.000,220.000 L505.000,220.000 L505.000,405.000 L500.000,405.000 Z" fill="#6f7c8a" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M770.000,220.000 L770.000,455.000 L505.000,455.000 L505.000,405.000 L505.000,220.000 L770.000,220.000 Z M70.000,455.000 L70.000,220.000 L335.000,220.000 L335.000,405.000 L335.000,455.000 L70.000,455.000 Z" fill="#f0f2f5" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M500.000,405.000 L500.000,220.000 L340.000,220.000 L340.000,405.000 L500.000,405.000 Z" fill="#d0d8e1" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M415.000,397.500 L415.000,267.500 L345.000,267.500 L345.000,397.500 L415.000,397.500 Z" fill="#98a8ba" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M477.500,275.000 L477.500,225.000 L427.500,225.000 L427.500,275.000 L477.500,275.000 Z" fill="#829aaf" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<line x1="344.99999999999994" y1="386.6666666666667" x2="415.0" y2="386.6666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="375.83333333333337" x2="415.0" y2="375.83333333333337" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="365.0" x2="415.0" y2="365.0" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="354.1666666666667" x2="415.0" y2="354.1666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="343.3333333333333" x2="415.0" y2="343.3333333333333" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="332.5" x2="415.0" y2="332.5" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="321.6666666666667" x2="415.0" y2="321.6666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="310.83333333333337" x2="415.0" y2="310.83333333333337" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="300.0" x2="415.0" y2="300.0" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="289.1666666666667" x2="415.0" y2="289.1666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="278.33333333333337" x2="415.0" y2="278.33333333333337" stroke="#e9edf2"/>
+<text x="379.99999999999994" y="332.5" text-anchor="middle" class="small">계단</text>
+<text x="452.49999999999994" y="249.99999999999997" text-anchor="middle" class="small">EV</text>
+<circle cx="420.0" cy="455.0" r="4" fill="#b34c20"/><text x="420.0" y="475.0" text-anchor="middle" class="small">출입</text>
+<text x="40" y="515" class="label">외곽 28.00 × 최대 9.40 m | 전용 0.00㎡ · 공용 260.24㎡ · 서비스 0.00㎡ · 외곽 263.20㎡</text>
+<text x="40" y="541" class="small">벽 영역 2.96㎡ 별도 / 공용은 코어 포함 / 필로티·최상층 잔여 공용은 예약 영역 / 법정 연면적 null</text>
+<text x="40" y="610" font-size="20" font-weight="bold">TYPICAL / 기준층</text>
+<path d="M770.000,885.000 L770.000,650.000 L70.000,650.000 L70.000,885.000 L770.000,885.000 Z" fill="#fff" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M335.000,685.000 L335.000,650.000 L70.000,650.000 L70.000,685.000 L335.000,685.000 Z" fill="#fff0be" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M770.000,685.000 L770.000,650.000 L505.000,650.000 L505.000,685.000 L770.000,685.000 Z" fill="#fff0be" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M505.000,885.000 L505.000,835.000 L335.000,835.000 L335.000,885.000 L505.000,885.000 Z" fill="#f0f2f5" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M335.000,835.000 L335.000,650.000 L340.000,650.000 L340.000,835.000 L335.000,835.000 Z M500.000,835.000 L500.000,650.000 L505.000,650.000 L505.000,835.000 L500.000,835.000 Z" fill="#6f7c8a" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M335.000,885.000 L335.000,685.000 L70.000,685.000 L70.000,885.000 L335.000,885.000 Z" fill="#d7f0e6" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<line x1="149.5" y1="885.0" x2="149.5" y2="791.0" stroke="#8197ad"/>
+<line x1="255.49999999999997" y1="885.0" x2="255.49999999999997" y2="791.0" stroke="#8197ad"/>
+<text x="202.5" y="782.0" text-anchor="middle" class="label">84형 · 84.80㎡</text>
+<text x="202.5" y="804.0" text-anchor="middle" class="small">주방·욕실·현관 개략 영역</text>
+<text x="109.75" y="852.5" text-anchor="middle" class="small">침실</text>
+<text x="202.5" y="852.5" text-anchor="middle" class="small">거실</text>
+<text x="295.25" y="852.5" text-anchor="middle" class="small">침실</text>
+<path d="M770.000,885.000 L770.000,685.000 L505.000,685.000 L505.000,885.000 L770.000,885.000 Z" fill="#d7f0e6" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<line x1="584.5" y1="885.0" x2="584.5" y2="791.0" stroke="#8197ad"/>
+<line x1="690.5" y1="885.0" x2="690.5" y2="791.0" stroke="#8197ad"/>
+<text x="637.5" y="782.0" text-anchor="middle" class="label">84형 · 84.80㎡</text>
+<text x="637.5" y="804.0" text-anchor="middle" class="small">주방·욕실·현관 개략 영역</text>
+<text x="544.75" y="852.5" text-anchor="middle" class="small">침실</text>
+<text x="637.5" y="852.5" text-anchor="middle" class="small">거실</text>
+<text x="730.25" y="852.5" text-anchor="middle" class="small">침실</text>
+<path d="M500.000,835.000 L500.000,650.000 L340.000,650.000 L340.000,835.000 L500.000,835.000 Z" fill="#d0d8e1" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M415.000,827.500 L415.000,697.500 L345.000,697.500 L345.000,827.500 L415.000,827.500 Z" fill="#98a8ba" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<path d="M477.500,705.000 L477.500,655.000 L427.500,655.000 L427.500,705.000 L477.500,705.000 Z" fill="#829aaf" fill-rule="evenodd" stroke="#34485e" stroke-width="1.2"/>
+<line x1="344.99999999999994" y1="816.6666666666666" x2="415.0" y2="816.6666666666666" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="805.8333333333334" x2="415.0" y2="805.8333333333334" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="795.0" x2="415.0" y2="795.0" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="784.1666666666666" x2="415.0" y2="784.1666666666666" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="773.3333333333334" x2="415.0" y2="773.3333333333334" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="762.5" x2="415.0" y2="762.5" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="751.6666666666667" x2="415.0" y2="751.6666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="740.8333333333334" x2="415.0" y2="740.8333333333334" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="730.0" x2="415.0" y2="730.0" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="719.1666666666667" x2="415.0" y2="719.1666666666667" stroke="#e9edf2"/>
+<line x1="344.99999999999994" y1="708.3333333333334" x2="415.0" y2="708.3333333333334" stroke="#e9edf2"/>
+<text x="379.99999999999994" y="762.5" text-anchor="middle" class="small">계단</text>
+<text x="452.49999999999994" y="680.0" text-anchor="middle" class="small">EV</text>
+<polyline points="335.0,860.0 420.0,860.0 420.0,835.0" fill="none" stroke="#9c4094" stroke-dasharray="4 3" stroke-width="1.7"/>
+<polyline points="504.99999999999994,860.0 420.0,860.0 420.0,835.0" fill="none" stroke="#9c4094" stroke-dasharray="4 3" stroke-width="1.7"/>
+<line x1="95.0" y1="885.0" x2="310.0" y2="885.0" stroke="#156cbd" stroke-width="5"/>
+<line x1="530.0" y1="885.0" x2="745.0" y2="885.0" stroke="#156cbd" stroke-width="5"/>
+<circle cx="420.0" cy="885.0" r="4" fill="#b34c20"/><text x="420.0" y="905.0" text-anchor="middle" class="small">출입</text>
+<text x="40" y="945" class="label">외곽 28.00 × 최대 9.40 m | 전용 169.60㎡ · 공용 60.96㎡ · 서비스 29.68㎡ · 외곽 263.20㎡</text>
+<text x="40" y="971" class="small">벽 영역 2.96㎡ 별도 / 공용은 코어 포함 / 필로티·최상층 잔여 공용은 예약 영역 / 법정 연면적 null</text>
+<text x="40" y="1065" class="warn">층별 원장: 1층 필로티 + 2~4층 주거. 최종 자료는 사용자 원도면·면적표로 신규 버전 등록.</text>
+</svg>

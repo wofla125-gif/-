@@ -1,0 +1,72 @@
+{
+  "reviewed_on": "2026-10-29",
+  "sources": [
+    {
+      "id": "NATIONAL",
+      "reference": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0086&lsiSeq=290833&urlMode=lsScJoRltInfoR",
+      "article": "제86조",
+      "effective_from": "2026-10-06",
+      "retrieved_at": "2026-10-29T10:07:42.127992+00:00",
+      "http_status": 200,
+      "response_sha256": "b5b10ff2618bb83dd3b255edaf4d850ecbe60d37d4c89276b87154b0a9494d1a",
+      "review": "MANUAL_RESEARCH_OF_GENERAL_CASE_NOT_SITE_APPLICABILITY",
+      "retained_raw_text": false
+    },
+    {
+      "id": "SEOUL",
+      "reference": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2171799&chrClsCd=010202",
+      "article": "제35조",
+      "effective_from": "2026-10-01",
+      "retrieved_at": "2026-10-29T10:07:42.014324+00:00",
+      "http_status": 200,
+      "response_sha256": "27c730740c028e2cbd556162daeca9faba4433dc328beb31b698a13f9f40cec0",
+      "review": "MANUAL_RESEARCH_OF_GENERAL_CASE_NOT_SITE_APPLICABILITY",
+      "retained_raw_text": false
+    },
+    {
+      "id": "NAMYANGJU",
+      "reference": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2129563&chrClsCd=010202",
+      "article": "제30조",
+      "effective_from": "2026-05-15",
+      "retrieved_at": "2026-10-29T10:07:41.938895+00:00",
+      "http_status": 200,
+      "response_sha256": "6baf053c1033c2732d31847d6b92a071954ce89b9a1343a45c797d9a2df33858",
+      "review": "MANUAL_RESEARCH_OF_GENERAL_CASE_NOT_SITE_APPLICABILITY",
+      "retained_raw_text": false
+    },
+    {
+      "id": "HANAM",
+      "reference": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2076419&chrClsCd=010202",
+      "article": "제34조",
+      "effective_from": "2025-10-02",
+      "retrieved_at": "2026-10-29T10:07:42.107805+00:00",
+      "http_status": 200,
+      "response_sha256": "80d7e2168513d49354035778b3f576ba956d156d362fbd317d1fa2d64026a382",
+      "review": "MANUAL_RESEARCH_OF_GENERAL_CASE_NOT_SITE_APPLICABILITY",
+      "retained_raw_text": false
+    },
+    {
+      "id": "HEIGHT_INTERPRETATION",
+      "reference": "https://www.moleg.go.kr/lawinfo/nwLwAnInfo.mo?cs_seq=428361&mid=a10106020000",
+      "case_number": "21-0403",
+      "answered_on": "2021-10-15",
+      "retrieved_at": "2026-10-29T10:07:42.138499+00:00",
+      "http_status": 200,
+      "response_sha256": "d813c6f964cd63e69a02c043ce7d4feee987fc3995e910e185061d29f198895b",
+      "review": "INTERPRETATION_COMPARED_TO_CURRENT_GENERAL_CLAUSE_NOT_SITE_APPROVAL",
+      "retained_raw_text": false
+    },
+    {
+      "id": "WINDOW_INTERPRETATION",
+      "reference": "https://www.moleg.go.kr/lawinfo/nwLwAnInfo.mo?cs_seq=429140&mid=a10106020000",
+      "case_number": "21-0590",
+      "answered_on": "2021-12-01",
+      "retrieved_at": "2026-10-29T10:07:42.203766+00:00",
+      "http_status": 200,
+      "response_sha256": "cb00d3194bb6c1fc610ee3c0a8d6108eb3395072054f162fe8a0da3e899a38a8",
+      "review": "INTERPRETATION_COMPARED_TO_CURRENT_GENERAL_CLAUSE_NOT_SITE_APPROVAL",
+      "retained_raw_text": false
+    }
+  ],
+  "actual_site_approval": false
+}

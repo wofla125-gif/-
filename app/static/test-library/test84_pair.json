@@ -1,0 +1,968 @@
+{
+  "template_key": "test84_pair",
+  "name": "SYNTHETIC_TEST 84형 2세대·1코어",
+  "data_class": "SYNTHETIC_TEST",
+  "unit": "m",
+  "axis_order": "xy",
+  "reference_point": [
+    0,
+    0
+  ],
+  "north_direction": [
+    0,
+    1
+  ],
+  "elevation_datum": "SYNTHETIC_TEST 1층 바닥=로컬 0m. 실제 측량 기준고 아님",
+  "allowed_rotations_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "source": {
+    "id": "test84_pair_owned",
+    "title": "SYNTHETIC_TEST 직접 작성 시험 주동",
+    "provider": "프로젝트 자체 작성",
+    "reference": "app/static/test-library/test84_pair.png",
+    "as_of": "2026-10-21",
+    "acquired_on": "2026-10-21",
+    "retention": "USER_OWNED",
+    "rights_basis": "사용자 CHG-018 지시로 독자 좌표·도면 작성. 외부 평면 복제·추적 아님",
+    "data_class": "SYNTHETIC_TEST",
+    "source_accuracy_m": 0,
+    "accuracy_unknown_reason": "직접 정의한 시험 좌표의 수치 정확도만 의미. 실측 정확도 아님"
+  },
+  "drawing_review": {
+    "status": "OWNER_REVIEWED",
+    "note": "SYNTHETIC_TEST 렌더링 후 자체 도형 대조. 사용자 실도면 검수 아님",
+    "reviewer": "SYNTHETIC_TEST 자체 작성·대조",
+    "reviewed_on": "2026-10-21",
+    "original_sha256": "c6386d9d7bd81bba5c1583e5a0c72c19805ea97b2d165c43a1d08d1f13ded8fa"
+  },
+  "plans": [
+    {
+      "id": "PILOTIS",
+      "name": "SYNTHETIC_TEST PILOTIS",
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.0,
+              0.0
+            ],
+            [
+              28.0,
+              9.4
+            ],
+            [
+              0.0,
+              9.4
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "units": [],
+      "cores": [
+        {
+          "id": "core0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  17.2,
+                  2.0
+                ],
+                [
+                  17.2,
+                  9.4
+                ],
+                [
+                  10.799999999999999,
+                  9.4
+                ],
+                [
+                  10.799999999999999,
+                  2.0
+                ],
+                [
+                  17.2,
+                  2.0
+                ]
+              ]
+            ]
+          },
+          "stairs": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  13.799999999999999,
+                  2.3
+                ],
+                [
+                  13.799999999999999,
+                  7.5
+                ],
+                [
+                  10.999999999999998,
+                  7.5
+                ],
+                [
+                  10.999999999999998,
+                  2.3
+                ],
+                [
+                  13.799999999999999,
+                  2.3
+                ]
+              ]
+            ]
+          },
+          "elevators": [
+            {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    16.299999999999997,
+                    7.2
+                  ],
+                  [
+                    16.299999999999997,
+                    9.200000000000001
+                  ],
+                  [
+                    14.299999999999999,
+                    9.200000000000001
+                  ],
+                  [
+                    14.299999999999999,
+                    7.2
+                  ],
+                  [
+                    16.299999999999997,
+                    7.2
+                  ]
+                ]
+              ]
+            }
+          ],
+          "entrance": [
+            14.0,
+            2.0
+          ],
+          "basement_anchor": [
+            14.0,
+            2.2
+          ],
+          "basement_level_m": null,
+          "unknown_reason": "SYNTHETIC_TEST 지하 연결·피난·구조 미검토"
+        }
+      ],
+      "parts": [
+        {
+          "id": "lobby0",
+          "kind": "COMMON",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  17.4,
+                  0.0
+                ],
+                [
+                  17.4,
+                  2.0
+                ],
+                [
+                  10.6,
+                  2.0
+                ],
+                [
+                  10.6,
+                  0.0
+                ],
+                [
+                  17.4,
+                  0.0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "wall0",
+          "kind": "WALL",
+          "geometry": {
+            "type": "MultiPolygon",
+            "coordinates": [
+              [
+                [
+                  [
+                    10.6,
+                    2.0
+                  ],
+                  [
+                    10.6,
+                    9.4
+                  ],
+                  [
+                    10.799999999999999,
+                    9.4
+                  ],
+                  [
+                    10.799999999999999,
+                    2.0
+                  ],
+                  [
+                    10.6,
+                    2.0
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    17.2,
+                    2.0
+                  ],
+                  [
+                    17.2,
+                    9.4
+                  ],
+                  [
+                    17.4,
+                    9.4
+                  ],
+                  [
+                    17.4,
+                    2.0
+                  ],
+                  [
+                    17.2,
+                    2.0
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "reserved",
+          "kind": "COMMON",
+          "geometry": {
+            "type": "MultiPolygon",
+            "coordinates": [
+              [
+                [
+                  [
+                    28.0,
+                    9.4
+                  ],
+                  [
+                    28.0,
+                    0.0
+                  ],
+                  [
+                    17.4,
+                    0.0
+                  ],
+                  [
+                    17.4,
+                    2.0
+                  ],
+                  [
+                    17.4,
+                    9.4
+                  ],
+                  [
+                    28.0,
+                    9.4
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    9.4
+                  ],
+                  [
+                    10.6,
+                    9.4
+                  ],
+                  [
+                    10.6,
+                    2.0
+                  ],
+                  [
+                    10.6,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "facades": [
+        {
+          "id": "opaque0_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              28.0,
+              0.0
+            ],
+            [
+              28.0,
+              9.4
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_1",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              28.0,
+              9.4
+            ],
+            [
+              0.0,
+              9.4
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_2",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              9.4
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_3",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "building_entrances": [
+        [
+          14.0,
+          0
+        ]
+      ],
+      "area_schedule": {
+        "exclusive_m2": 0,
+        "shared_m2": 260.24,
+        "service_m2": 0,
+        "outline_m2": 263.2,
+        "reference": "직접 정의한 시험 좌표. 법정 연면적·공급면적과 구분. 같은 공통 엔진으로 대조."
+      }
+    },
+    {
+      "id": "TYPICAL",
+      "name": "SYNTHETIC_TEST TYPICAL",
+      "outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.0,
+              0.0
+            ],
+            [
+              28.0,
+              9.4
+            ],
+            [
+              0.0,
+              9.4
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "units": [
+        {
+          "id": "u0_0",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  10.6,
+                  0.0
+                ],
+                [
+                  10.6,
+                  8.0
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  10.6,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 84.8,
+          "core_id": "core0",
+          "entrance": [
+            10.6,
+            1
+          ],
+          "access_path": [
+            [
+              10.6,
+              1
+            ],
+            [
+              14.0,
+              1
+            ],
+            [
+              14.0,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "u0_1",
+          "type_label": "84",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  28.0,
+                  0.0
+                ],
+                [
+                  28.0,
+                  8.0
+                ],
+                [
+                  17.4,
+                  8.0
+                ],
+                [
+                  17.4,
+                  0.0
+                ],
+                [
+                  28.0,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          "exclusive_area_m2": 84.8,
+          "core_id": "core0",
+          "entrance": [
+            17.4,
+            1
+          ],
+          "access_path": [
+            [
+              17.4,
+              1
+            ],
+            [
+              14.0,
+              1
+            ],
+            [
+              14.0,
+              2
+            ]
+          ]
+        }
+      ],
+      "cores": [
+        {
+          "id": "core0",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  17.2,
+                  2.0
+                ],
+                [
+                  17.2,
+                  9.4
+                ],
+                [
+                  10.799999999999999,
+                  9.4
+                ],
+                [
+                  10.799999999999999,
+                  2.0
+                ],
+                [
+                  17.2,
+                  2.0
+                ]
+              ]
+            ]
+          },
+          "stairs": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  13.799999999999999,
+                  2.3
+                ],
+                [
+                  13.799999999999999,
+                  7.5
+                ],
+                [
+                  10.999999999999998,
+                  7.5
+                ],
+                [
+                  10.999999999999998,
+                  2.3
+                ],
+                [
+                  13.799999999999999,
+                  2.3
+                ]
+              ]
+            ]
+          },
+          "elevators": [
+            {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    16.299999999999997,
+                    7.2
+                  ],
+                  [
+                    16.299999999999997,
+                    9.200000000000001
+                  ],
+                  [
+                    14.299999999999999,
+                    9.200000000000001
+                  ],
+                  [
+                    14.299999999999999,
+                    7.2
+                  ],
+                  [
+                    16.299999999999997,
+                    7.2
+                  ]
+                ]
+              ]
+            }
+          ],
+          "entrance": [
+            14.0,
+            2.0
+          ],
+          "basement_anchor": [
+            14.0,
+            2.2
+          ],
+          "basement_level_m": null,
+          "unknown_reason": "SYNTHETIC_TEST 지하 연결·피난·구조 미검토"
+        }
+      ],
+      "parts": [
+        {
+          "id": "balcony0_0",
+          "kind": "SERVICE",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  10.6,
+                  8.0
+                ],
+                [
+                  10.6,
+                  9.4
+                ],
+                [
+                  0.0,
+                  9.4
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  10.6,
+                  8.0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "balcony0_1",
+          "kind": "SERVICE",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  28.0,
+                  8.0
+                ],
+                [
+                  28.0,
+                  9.4
+                ],
+                [
+                  17.4,
+                  9.4
+                ],
+                [
+                  17.4,
+                  8.0
+                ],
+                [
+                  28.0,
+                  8.0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lobby0",
+          "kind": "COMMON",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  17.4,
+                  0.0
+                ],
+                [
+                  17.4,
+                  2.0
+                ],
+                [
+                  10.6,
+                  2.0
+                ],
+                [
+                  10.6,
+                  0.0
+                ],
+                [
+                  17.4,
+                  0.0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "wall0",
+          "kind": "WALL",
+          "geometry": {
+            "type": "MultiPolygon",
+            "coordinates": [
+              [
+                [
+                  [
+                    10.6,
+                    2.0
+                  ],
+                  [
+                    10.6,
+                    9.4
+                  ],
+                  [
+                    10.799999999999999,
+                    9.4
+                  ],
+                  [
+                    10.799999999999999,
+                    2.0
+                  ],
+                  [
+                    10.6,
+                    2.0
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    17.2,
+                    2.0
+                  ],
+                  [
+                    17.2,
+                    9.4
+                  ],
+                  [
+                    17.4,
+                    9.4
+                  ],
+                  [
+                    17.4,
+                    2.0
+                  ],
+                  [
+                    17.2,
+                    2.0
+                  ]
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "facades": [
+        {
+          "id": "daylight_u0_0",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u0_0",
+          "points": [
+            [
+              1.0,
+              0
+            ],
+            [
+              9.6,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "daylight_u0_1",
+          "kind": "PRIMARY_DAYLIGHT",
+          "unit_id": "u0_1",
+          "points": [
+            [
+              18.4,
+              0
+            ],
+            [
+              27.0,
+              0
+            ]
+          ],
+          "outward_normal": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "opaque0_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              28.0,
+              0.0
+            ],
+            [
+              28.0,
+              9.4
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_1",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              28.0,
+              9.4
+            ],
+            [
+              0.0,
+              9.4
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_2",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              9.4
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "opaque0_3",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "opaque1_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              9.6,
+              0.0
+            ],
+            [
+              18.4,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "opaque2_0",
+          "kind": "OPAQUE",
+          "points": [
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "building_entrances": [
+        [
+          14.0,
+          0
+        ]
+      ],
+      "area_schedule": {
+        "exclusive_m2": 169.6,
+        "shared_m2": 60.96000000000001,
+        "service_m2": 29.680000000000007,
+        "outline_m2": 263.2,
+        "reference": "직접 정의한 시험 좌표. 법정 연면적·공급면적과 구분. 같은 공통 엔진으로 대조."
+      }
+    }
+  ],
+  "floors": [
+    {
+      "floor_no": 1,
+      "kind": "PILOTIS",
+      "plan_id": "PILOTIS",
+      "elevation_m": 0,
+      "height_m": 3.6
+    },
+    {
+      "floor_no": 2,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 3.6,
+      "height_m": 3.0
+    },
+    {
+      "floor_no": 3,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 6.6,
+      "height_m": 3.0
+    },
+    {
+      "floor_no": 4,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 9.6,
+      "height_m": 3.0
+    },
+    {
+      "floor_no": 5,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 12.6,
+      "height_m": 3.0
+    },
+    {
+      "floor_no": 6,
+      "kind": "RESIDENTIAL",
+      "plan_id": "TYPICAL",
+      "elevation_m": 15.6,
+      "height_m": 3.0
+    }
+  ],
+  "structure_notes": "개략 시험 도형. 벽체·기둥 배치, 피난, 채광, 방화, 무장애, 구조 안전, 지하 연결 모두 미검토. 발코니는 SERVICE 산술 영역.",
+  "change_reason": "CHG-018 인터넷 사례의 공간 종류만 참고한 독자 합성 시험. 최종본은 사용자 실도면으로 교체."
+}

@@ -1,0 +1,214 @@
+{
+  "format": "PUBLISHED_SITE_REFERENCE_V1",
+  "id": "wangsuk-a2",
+  "recorded_on": "2026-10-22",
+  "project_name": "남양주왕숙 A-2 · 공식 조건 검토",
+  "input_address": "경기도 남양주시 진접읍 연평리 751",
+  "data_class": "REAL",
+  "use_in_calculation": false,
+  "boundary_geometry": null,
+  "representative_location": {
+    "latitude": 37.6886373,
+    "longitude": 127.1692608,
+    "source_id": "lh-corrected-20250729",
+    "meaning": "LH 공고 지도 대표점. 블록 중심/경계/측량성과 아님"
+  },
+  "scope": {
+    "parcel_scope_verified": false,
+    "current_legal_applicability_verified": false,
+    "latest_amendment_completeness": "NOT_PROVEN",
+    "named_block_confirmed_by_user": true
+  },
+  "target_mix_conflict": {
+    "status": "CONFLICT_WITH_PUBLISHED_PLAN",
+    "requirement_id": "REQ-006",
+    "requested": "예시 주택형 구성",
+    "published": "전용 60㎡ 이하",
+    "action": "공고 조건에 맞춰 주택형 구성을 검토합니다."
+  },
+  "sources": [
+    {
+      "id": "district-2025-940",
+      "title": "국토교통부 제2025-940호 지구계획 변경(4차)",
+      "publisher": "국토교통부 / 토지이음",
+      "published_on": "2025-12-31",
+      "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=629630",
+      "locator": "PDF 11쪽, 308쪽(관보 493쪽), A-2 변경 별표",
+      "rights": "공공 고시. 토지이음 공공누리 출처표시 안내. 원문 출처와 고시번호 유지"
+    },
+    {
+      "id": "lh-corrected-20250729",
+      "title": "LH 남양주왕숙 A-2 정정 입주자모집공고",
+      "publisher": "한국토지주택공사",
+      "published_on": "2025-07-29",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060931&uppAisTpCd=39",
+      "locator": "정정 모집공고 PDF 4쪽 공급규모·공급대상표; LH 페이지 지도 대표점 lat_0/lng_0",
+      "rights": "공개 열람. 사실 요약과 링크만 보관; 도면 복제·전사·제품 편입 권한 미확인"
+    },
+    {
+      "id": "myhome-location",
+      "title": "마이홈 남양주왕숙 A-2 모집공고 위치",
+      "publisher": "마이홈 / 한국토지주택공사",
+      "published_on": "2025-07-24",
+      "url": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1238",
+      "locator": "주택정보 fullAdres: 진접읍 연평리 751",
+      "rights": "공개 주소 사실과 링크만 보관"
+    },
+    {
+      "id": "project-2025-235",
+      "title": "국토교통부 제2025-235호 A-2 사업계획 변경승인",
+      "publisher": "국토교통부 / 토지이음",
+      "published_on": "2025-05-16",
+      "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=610906",
+      "locator": "고시 제목·번호·일자 확인, 원문 상세 수치 적용 미검수",
+      "rights": "고시 식별 메타데이터만 보관"
+    }
+  ],
+  "claims": [
+    {
+      "key": "block",
+      "label": "대상 블록",
+      "value": "남양주왕숙 A-2",
+      "unit": "",
+      "kind": "IDENTITY",
+      "source_ids": [
+        "district-2025-940",
+        "lh-corrected-20250729"
+      ],
+      "note": "왕숙2 A-2와 다른 사업",
+      "use_in_calculation": false
+    },
+    {
+      "key": "district_area_m2",
+      "label": "지구계획 획지면적",
+      "value": 22558,
+      "unit": "㎡",
+      "kind": "DISTRICT_PLAN_CONDITION",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "공식 문서 면적. 측량·공제·계산 경계 대조 전",
+      "use_in_calculation": false
+    },
+    {
+      "key": "coverage_limit_percent",
+      "label": "지구계획 건폐율",
+      "value": 50,
+      "unit": "%",
+      "kind": "DISTRICT_PLAN_CONDITION",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "A-2 변경 별표 수치. 실제 적용 규칙 묶음 검수 전",
+      "use_in_calculation": false
+    },
+    {
+      "key": "far_limit_percent",
+      "label": "지구계획 용적률",
+      "value": 220,
+      "unit": "%",
+      "kind": "DISTRICT_PLAN_CONDITION",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "A-2 변경 별표 수치. 다른 적용 조건·변경 이력 대조 필요",
+      "use_in_calculation": false
+    },
+    {
+      "key": "maximum_storeys",
+      "label": "지구계획 최고층수",
+      "value": 30,
+      "unit": "층",
+      "kind": "DISTRICT_PLAN_CONDITION",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "높이(m)·표고·공급계획 28층과 구분",
+      "use_in_calculation": false
+    },
+    {
+      "key": "unit_area_limit",
+      "label": "지구계획 주택규모",
+      "value": "전용 60㎡ 이하",
+      "unit": "",
+      "kind": "DISTRICT_PLAN_CONDITION",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "현재 목표의 84형과 충돌. 목표 구성비를 변경하지 않음",
+      "use_in_calculation": false
+    },
+    {
+      "key": "district_planned_units",
+      "label": "지구계획 건설호수",
+      "value": 620,
+      "unit": "호",
+      "kind": "RECORDED_PLAN",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "공공분양 신혼 409호 + 행복 신혼 211호. 최적화 목표가 아님",
+      "use_in_calculation": false
+    },
+    {
+      "key": "supply_total_units",
+      "label": "공급계획 전체 세대수",
+      "value": 608,
+      "unit": "호",
+      "kind": "RECORDED_PLAN",
+      "source_ids": [
+        "lh-corrected-20250729"
+      ],
+      "note": "공공분양 401호 + 향후 행복주택 207호. 지구계획 620호와 구분",
+      "use_in_calculation": false
+    },
+    {
+      "key": "supply_unit_types",
+      "label": "공급계획 주택형",
+      "value": "46형·55형",
+      "unit": "",
+      "kind": "RECORDED_PLAN",
+      "source_ids": [
+        "lh-corrected-20250729"
+      ],
+      "note": "기존 59형 30%·84형 70% 요구를 대체하지 않음",
+      "use_in_calculation": false
+    },
+    {
+      "key": "supply_max_storeys",
+      "label": "공급계획 최고층수",
+      "value": 28,
+      "unit": "층",
+      "kind": "RECORDED_PLAN",
+      "source_ids": [
+        "lh-corrected-20250729"
+      ],
+      "note": "계획된 동의 층수이며 지구계획 상한30층을 대체하지 않음",
+      "use_in_calculation": false
+    },
+    {
+      "key": "parking_formula",
+      "label": "적용 주차 산식",
+      "value": null,
+      "unit": "",
+      "kind": "UNVERIFIED",
+      "source_ids": [
+        "lh-corrected-20250729"
+      ],
+      "note": "주택유형·면적·사업승인·조례 적용 관계 검수 필요",
+      "use_in_calculation": false
+    },
+    {
+      "key": "boundary",
+      "label": "계산용 사업경계",
+      "value": null,
+      "unit": "",
+      "kind": "UNVERIFIED",
+      "source_ids": [
+        "district-2025-940"
+      ],
+      "note": "블록 도면과 좌표 정합 전. 대표점이나 주소 필지를 전체 경계로 쓰지 않음",
+      "use_in_calculation": false
+    }
+  ]
+}
